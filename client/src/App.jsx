@@ -160,7 +160,7 @@ export default function Portfolio() {
   const [isLoading, setIsLoading] = useState(true);
   const [activeProject, setActiveProject] = useState(null);
 
-  const resumeLink = "https://drive.google.com/file/d/1qGF1vAs4NxqVFd6MYUv3-Dp9tv6igPlb/view?usp=sharing";
+  const resumeLink = "https://drive.google.com/file/d/1AFQCB2IqpPCaaYbdpiSJswakuMHwa12-/view?usp=sharing";
 
   // LENIS SMOOTH SCROLL
   useLayoutEffect(() => {
